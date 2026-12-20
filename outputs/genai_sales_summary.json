@@ -1,0 +1,200 @@
+{
+  "dataset_metadata": {
+    "label": "DATA_PUBLIK_PROKSI",
+    "source": "Brazilian E-Commerce Public Dataset by Olist (Kaggle)",
+    "period": "2017-01-01 to 2018-01-31",
+    "status_filter": "delivered",
+    "metric_definition": "Sum of order item price excluding freight_value",
+    "limitations": [
+      "Data historis 2017-2018, bukan transaksi real-time saat ini.",
+      "Berasal dari marketplace Brasil (satuan nilai historis, bukan IDR atau potongan marketplace Indonesia).",
+      "Digunakan sebagai proksi untuk memvalidasi alur analitik, dasbor, dan prompt Gen AI sebelum data primer UMKM tersedia."
+    ]
+  },
+  "kpi_summary": {
+    "total_sales": 6887547.01,
+    "total_orders": 50497,
+    "total_items": 57593,
+    "average_order_value": 136.4,
+    "top3_category_share_pct": 24.1,
+    "top10_category_share_pct": 62.8
+  },
+  "monthly_trend": [
+    {
+      "month": "2017-01",
+      "total_sales": 111798.36,
+      "order_count": 750,
+      "item_count": 913,
+      "aov": 149.06,
+      "growth_pct": 0.0
+    },
+    {
+      "month": "2017-02",
+      "total_sales": 234223.4,
+      "order_count": 1653,
+      "item_count": 1858,
+      "aov": 141.7,
+      "growth_pct": 109.5
+    },
+    {
+      "month": "2017-03",
+      "total_sales": 359198.85,
+      "order_count": 2546,
+      "item_count": 2897,
+      "aov": 141.08,
+      "growth_pct": 53.4
+    },
+    {
+      "month": "2017-04",
+      "total_sales": 340669.68,
+      "order_count": 2303,
+      "item_count": 2569,
+      "aov": 147.92,
+      "growth_pct": -5.2
+    },
+    {
+      "month": "2017-05",
+      "total_sales": 489338.25,
+      "order_count": 3546,
+      "item_count": 4004,
+      "aov": 138.0,
+      "growth_pct": 43.6
+    },
+    {
+      "month": "2017-06",
+      "total_sales": 421923.37,
+      "order_count": 3135,
+      "item_count": 3489,
+      "aov": 134.58,
+      "growth_pct": -13.8
+    },
+    {
+      "month": "2017-07",
+      "total_sales": 481604.52,
+      "order_count": 3872,
+      "item_count": 4416,
+      "aov": 124.38,
+      "growth_pct": 14.1
+    },
+    {
+      "month": "2017-08",
+      "total_sales": 554699.7,
+      "order_count": 4193,
+      "item_count": 4797,
+      "aov": 132.29,
+      "growth_pct": 15.2
+    },
+    {
+      "month": "2017-09",
+      "total_sales": 607399.67,
+      "order_count": 4150,
+      "item_count": 4737,
+      "aov": 146.36,
+      "growth_pct": 9.5
+    },
+    {
+      "month": "2017-10",
+      "total_sales": 648247.65,
+      "order_count": 4478,
+      "item_count": 5214,
+      "aov": 144.76,
+      "growth_pct": 6.7
+    },
+    {
+      "month": "2017-11",
+      "total_sales": 987765.37,
+      "order_count": 7289,
+      "item_count": 8475,
+      "aov": 135.51,
+      "growth_pct": 52.4
+    },
+    {
+      "month": "2017-12",
+      "total_sales": 726033.19,
+      "order_count": 5513,
+      "item_count": 6187,
+      "aov": 131.69,
+      "growth_pct": -26.5
+    },
+    {
+      "month": "2018-01",
+      "total_sales": 924645.0,
+      "order_count": 7069,
+      "item_count": 8037,
+      "aov": 130.8,
+      "growth_pct": 27.4
+    }
+  ],
+  "top_10_categories": [
+    {
+      "category_name": "bed_bath_table",
+      "total_sales": 566005.05,
+      "order_count": 5112,
+      "item_count": 5971,
+      "share_pct": 8.22
+    },
+    {
+      "category_name": "watches_gifts",
+      "total_sales": 549131.95,
+      "order_count": 2395,
+      "item_count": 2582,
+      "share_pct": 7.97
+    },
+    {
+      "category_name": "health_beauty",
+      "total_sales": 545238.6,
+      "order_count": 3868,
+      "item_count": 4200,
+      "share_pct": 7.92
+    },
+    {
+      "category_name": "sports_leisure",
+      "total_sales": 521846.97,
+      "order_count": 4115,
+      "item_count": 4620,
+      "share_pct": 7.58
+    },
+    {
+      "category_name": "computers_accessories",
+      "total_sales": 472290.16,
+      "order_count": 3120,
+      "item_count": 3698,
+      "share_pct": 6.86
+    },
+    {
+      "category_name": "cool_stuff",
+      "total_sales": 420356.71,
+      "order_count": 2446,
+      "item_count": 2560,
+      "share_pct": 6.1
+    },
+    {
+      "category_name": "furniture_decor",
+      "total_sales": 378386.41,
+      "order_count": 3578,
+      "item_count": 4639,
+      "share_pct": 5.49
+    },
+    {
+      "category_name": "toys",
+      "total_sales": 320439.56,
+      "order_count": 2558,
+      "item_count": 2713,
+      "share_pct": 4.65
+    },
+    {
+      "category_name": "garden_tools",
+      "total_sales": 283742.26,
+      "order_count": 2136,
+      "item_count": 2650,
+      "share_pct": 4.12
+    },
+    {
+      "category_name": "auto",
+      "total_sales": 270405.11,
+      "order_count": 1626,
+      "item_count": 1819,
+      "share_pct": 3.93
+    }
+  ]
+}
